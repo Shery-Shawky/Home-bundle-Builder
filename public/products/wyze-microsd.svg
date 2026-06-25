@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none">
+  <rect width="200" height="160" fill="#F3F4F6"/>
+  <rect x="70" y="55" width="60" height="50" rx="4" fill="#374151"/>
+  <rect x="78" y="63" width="44" height="34" rx="2" fill="#1F2937"/>
+  <text x="100" y="85" text-anchor="middle" font-family="monospace" font-size="10" fill="#9CA3AF">256GB</text>
+</svg>

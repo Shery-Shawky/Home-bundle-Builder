@@ -1,0 +1,269 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "stepNumber": 1,
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "nextLabel": "Choose your plan",
+      "productIds": [
+        "wyze-cam-v4",
+        "wyze-cam-pan-v3",
+        "wyze-cam-floodlight-v2",
+        "wyze-duo-cam-doorbell",
+        "wyze-battery-cam-pro"
+      ]
+    },
+    {
+      "id": "plan",
+      "stepNumber": 2,
+      "title": "Choose your plan",
+      "icon": "shield",
+      "nextLabel": "Choose your sensors",
+      "productIds": ["cam-unlimited", "cam-plus", "no-plan"]
+    },
+    {
+      "id": "sensors",
+      "stepNumber": 3,
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "nextLabel": "Add extra protection",
+      "productIds": [
+        "wyze-sense-motion",
+        "wyze-sense-entry",
+        "wyze-sense-hub"
+      ]
+    },
+    {
+      "id": "accessories",
+      "stepNumber": 4,
+      "title": "Add extra protection",
+      "icon": "grid",
+      "nextLabel": "Review your system",
+      "productIds": [
+        "wyze-microsd-256",
+        "wyze-outdoor-power-adapter",
+        "wyze-lamp-socket"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "1080p HD indoor/outdoor security",
+      "image": "/products/variants/wyze-cam-v4-white.svg",
+      "learnMoreUrl": "#",
+      "badge": "Save 22%",
+      "compareAtPrice": 35.98,
+      "price": 27.98,
+      "category": "cameras",
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#F5F5F5",
+          "image": "/products/variants/wyze-cam-v4-white.svg"
+        },
+        {
+          "id": "grey",
+          "label": "Grey",
+          "swatchColor": "#9CA3AF",
+          "image": "/products/variants/wyze-cam-v4-grey.svg"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#1F2937",
+          "image": "/products/variants/wyze-cam-v4-black.svg"
+        }
+      ]
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "/products/variants/wyze-cam-pan-v3-white.svg",
+      "learnMoreUrl": "#",
+      "badge": "Save 12%",
+      "compareAtPrice": 39.98,
+      "price": 34.98,
+      "category": "cameras",
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#F5F5F5",
+          "image": "/products/variants/wyze-cam-pan-v3-white.svg"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#1F2937",
+          "image": "/products/variants/wyze-cam-pan-v3-black.svg"
+        }
+      ]
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K HD camera with LED floodlight",
+      "image": "/products/variants/wyze-cam-floodlight-v2-white.svg",
+      "learnMoreUrl": "#",
+      "badge": "Save 22%",
+      "compareAtPrice": 89.98,
+      "price": 69.98,
+      "category": "cameras",
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#F5F5F5",
+          "image": "/products/variants/wyze-cam-floodlight-v2-white.svg"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#1F2937",
+          "image": "/products/variants/wyze-cam-floodlight-v2-black.svg"
+        }
+      ]
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "2K dual-camera video doorbell",
+      "image": "/products/wyze-duo-cam-doorbell.svg",
+      "learnMoreUrl": "#",
+      "price": 69.98,
+      "category": "cameras"
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "2K HDR wire-free security camera",
+      "image": "/products/variants/wyze-battery-cam-pro-white.svg",
+      "learnMoreUrl": "#",
+      "price": 89.98,
+      "category": "cameras",
+      "variants": [
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#F5F5F5",
+          "image": "/products/variants/wyze-battery-cam-pro-white.svg"
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#1F2937",
+          "image": "/products/variants/wyze-battery-cam-pro-black.svg"
+        }
+      ]
+    },
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "description": "Unlimited cameras, 14-day cloud storage",
+      "image": "/products/cam-unlimited.svg",
+      "compareAtPrice": 12.99,
+      "price": 9.99,
+      "category": "plan",
+      "isMonthly": true
+    },
+    {
+      "id": "cam-plus",
+      "name": "Cam Plus",
+      "description": "Smart detections for up to 3 cameras",
+      "image": "/products/cam-plus.svg",
+      "compareAtPrice": 2.99,
+      "price": 1.67,
+      "category": "plan",
+      "isMonthly": true
+    },
+    {
+      "id": "no-plan",
+      "name": "No plan",
+      "description": "Continue without a subscription plan",
+      "image": "/products/no-plan.svg",
+      "price": 0,
+      "category": "plan"
+    },
+    {
+      "id": "wyze-sense-motion",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Motion detection for your home",
+      "image": "/products/wyze-sense-motion.svg",
+      "compareAtPrice": 34.99,
+      "price": 29.99,
+      "category": "sensors"
+    },
+    {
+      "id": "wyze-sense-entry",
+      "name": "Wyze Sense Entry Sensor",
+      "description": "Door and window open detection",
+      "image": "/products/wyze-sense-entry.svg",
+      "compareAtPrice": 34.99,
+      "price": 29.99,
+      "category": "sensors"
+    },
+    {
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Central hub for Wyze Sense sensors",
+      "image": "/products/wyze-sense-hub.svg",
+      "price": 0,
+      "category": "sensors",
+      "isFree": true,
+      "required": true
+    },
+    {
+      "id": "wyze-microsd-256",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local storage for continuous recording",
+      "image": "/products/wyze-microsd.svg",
+      "compareAtPrice": 29.98,
+      "price": 20.98,
+      "category": "accessories"
+    },
+    {
+      "id": "wyze-outdoor-power-adapter",
+      "name": "Wyze Outdoor Power Adapter",
+      "description": "Weather-resistant power for outdoor cams",
+      "image": "/products/wyze-power-adapter.svg",
+      "price": 14.98,
+      "category": "accessories"
+    },
+    {
+      "id": "wyze-lamp-socket",
+      "name": "Wyze Lamp Socket",
+      "description": "Turn any lamp into a smart light + cam mount",
+      "image": "/products/wyze-lamp-socket.svg",
+      "price": 12.98,
+      "category": "accessories"
+    }
+  ],
+  "shipping": {
+    "label": "Fast Shipping",
+    "compareAtPrice": 5.99,
+    "price": 0
+  },
+  "financingMonthly": 19.19,
+  "initialState": {
+    "quantities": {
+      "wyze-cam-v4:white": 1,
+      "wyze-cam-pan-v3:white": 2,
+      "wyze-sense-motion": 2,
+      "wyze-sense-hub": 1,
+      "wyze-microsd-256": 2,
+      "cam-unlimited": 1
+    },
+    "activeVariants": {
+      "wyze-cam-v4": "white",
+      "wyze-cam-pan-v3": "white",
+      "wyze-cam-floodlight-v2": "white",
+      "wyze-battery-cam-pro": "white"
+    },
+    "activeStep": 0
+  }
+}
